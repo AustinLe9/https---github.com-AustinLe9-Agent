@@ -1,0 +1,15 @@
+# --- Core Web Framework ---
+fastapi==0.115.0
+uvicorn==0.30.1
+
+# --- Data Processing ---
+pandas==2.2.2
+pypdf==4.2.0
+requests==2.32.3
+python-dotenv==1.0.1
+
+# --- LlamaIndex Core + Ollama + Experimental Query Engine ---
+llama-index==0.11.19
+llama-index-core==0.11.19
+llama-index-llms-ollama==0.3.0
+llama-index-experimental
